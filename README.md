@@ -11,7 +11,7 @@ This is my side project to promote the **.opus audio format**.
 2. Add portrait display support so I can wear my PSP Go with a lanyard and naturally view the album artwork.
 3. Ensure the PSP's original system font can be reused.
 
-**In short, This psp homebrew is doing original support format plus opus playback with with album cover display. (portrait layout)**
+**In short, This psp homebrew is doing original support format plus opus playback with album cover display. (portrait layout)**
 
 ### Current Playback Implementation
 
