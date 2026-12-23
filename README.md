@@ -54,6 +54,8 @@ This is my side project to promote the **.opus audio format**.
 
 <img src="GorillaDemo.jpeg" alt="Fashion demo" width="200"/> <img src="demo.jpeg" alt="Fashion demo" width="200"/> 
 
+<img src="GothicDemo.jpeg" alt="Fashion demo" width="200"/> <img src="TanukiDemo.jpeg" alt="Fashion demo" width="200"/>
+
 ### Not to do
 
 1. Extend support format.
