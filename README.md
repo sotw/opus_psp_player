@@ -34,7 +34,7 @@ This is my side project to promote the **.opus audio format**.
   - `SELECT`: cycle display mode (1 / 2 / 3)
 - Supported formats: MP3, Opus, M4A (AAC-LC).
 - Cover art is read from embedded tags when available (MP3 APIC / Opus picture / M4A covr).  
-  Mode 3 also shows tag metadata (artist/title) when available.
+  Mode 3 also shows tag metadata (artist/title) when available. (Cover art could take time to load)
 
 ## Demo (3 display modes)
 
