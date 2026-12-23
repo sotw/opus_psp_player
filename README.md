@@ -1,22 +1,21 @@
 OPUS PSP Player v0.5
 ===========================
 
-This is my side project to promote .opus format. 
+This is my side project to promote .opus format.
 (Multiple AI assistant, not 100% human hand craft)
 
 Target :
 1. Besides psp original support plus only 1 new format .opus
-2. Make it can do portrait display so I can use lanyard to "wear" PSPGo and see the cover naturelly.
+2. Make it can do portrait display so I can use lanyard to "wear" PSPGo and see the cover naturally.
 3. Make sure the device font can be reused.
 
 So basically, I just want a .opus + cover display.
 
 Current core playback mechanism:
 
-Opus: existing libopusfile implementation.
+Opus: existing libopus file implementation.
 MP3: existing libmad implementation (to do: use hardware)
 M4A: hardware supported.
-
 ## How to use
 
 - Build (PSPDEV toolchain): `./build.sh` (or `make clean && make`) to generate `EBOOT.PBP`.
