@@ -52,7 +52,7 @@ This is my side project to promote the **.opus audio format**.
 
 ### Fashion demo
 
-<img src="fashion.jpeg" alt="Fashion demo" width="200"/> 
+<img src="demo.jpeg" alt="Fashion demo" width="200"/> 
 
 ### Not to do
 
