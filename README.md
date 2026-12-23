@@ -46,10 +46,10 @@ This is my side project to promote the **.opus audio format**.
 
 <img src="mode2.jpg" alt="Mode 2 - Browser + cover (horizontal)" width="360" />
 
-### Not to do
-
-1. extend support format. 
-
 ### Mode 3 - Portrait view (cover + time/metadata)
 
 <img src="mode3.jpg" alt="Mode 3 - Portrait view" width="200" />
+
+### Not to do
+
+1. extend support format. 
