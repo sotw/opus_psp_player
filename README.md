@@ -36,7 +36,7 @@ This is my side project to promote the **.opus audio format**.
 - Cover art is read from embedded tags when available (MP3 APIC / Opus picture / M4A covr).  
   Mode 3 also shows tag metadata (artist/title) when available. (Cover art could take time to load)
 
-## Demo (3 display modes)
+## Demo (3 display modes 1 fashion demo)
 
 ### Mode 1 - Browser (horizontal, no cover)
 
@@ -49,6 +49,10 @@ This is my side project to promote the **.opus audio format**.
 ### Mode 3 - Portrait view (cover + time/metadata)
 
 <img src="mode3.jpg" alt="Mode 3 - Portrait view" width="200" />
+
+### Fashion demo
+
+<img src="fashion.jpeg" alt="Fashion demo" width="200"/> 
 
 ### Not to do
 
