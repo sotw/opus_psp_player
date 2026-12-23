@@ -52,4 +52,5 @@ This is my side project to promote the **.opus audio format**.
 
 ### Not to do
 
-1. extend support format. 
+1. Extend support format.
+2. Any feature involved internet.
