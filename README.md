@@ -1,13 +1,15 @@
-## OPUS PSP Player v0.5
+OPUS PSP Player v0.5
 ===========================
 
-This is my side project to promote the .opus format.
-(Multiple AI assistants, not 100% human-crafted)
+This is my side project to promote .opus format. 
+(Multiple AI assistant, not 100% human hand craft)
 
 Target :
-1. Besides PSP's original support, add only 1 new format: .opus
-2. Make it support portrait display so I can use a lanyard to "wear" PSPGo and see the cover naturally.
+1. Besides psp original support plus only 1 new format .opus
+2. Make it can do portrait display so I can use lanyard to "wear" PSPGo and see the cover naturelly.
 3. Make sure the device font can be reused.
+
+So basically, I just want a .opus + cover display.
 
 Current core playback mechanism:
 
@@ -16,8 +18,9 @@ MP3: existing libmad implementation (to do: use hardware)
 M4A: hardware supported.
 
 ## How to use
-- Use ARC-5 CFW (I only test on ARC-5)
-- 7z x and put the folder under /PSP/GAME/ (for example `ms0:/PSP/GAME/opus_psp_player/EBOOT`)
+
+- Build (PSPDEV toolchain): `./build.sh` (or `make clean && make`) to generate `EBOOT.PBP`.
+- Copy `EBOOT.PBP` to your PSP game folder (for example `ms0:/PSP/GAME/PSPPLAYER/`).
 - Launch the app on PSP/PSP Go, then browse to your music folder.
 - Controls:
   - `Up/Down`: move selection
@@ -31,3 +34,16 @@ M4A: hardware supported.
 - Cover art is read from embedded tags when available (MP3 APIC / Opus picture / M4A covr).  
   Mode 3 also shows tag metadata (artist/title) when available.
 
+## Demo (3 display modes)
+
+### Mode 1 - Browser (horizontal, no cover)
+
+<img src="mode1.jpg" alt="Mode 1 - Browser (horizontal, no cover)" width="360" />
+
+### Mode 2 - Browser + cover (horizontal)
+
+<img src="mode2.jpg" alt="Mode 2 - Browser + cover (horizontal)" width="360" />
+
+### Mode 3 - Portrait view (cover + time/metadata)
+
+<img src="mode3.jpg" alt="Mode 3 - Portrait view" width="200" />
