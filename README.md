@@ -20,9 +20,7 @@ This is my side project to promote the **.opus audio format**.
 - **M4A:** Uses PSP hardware-supported decoding.
 
 ## How to use
-
-- Build (PSPDEV toolchain): `./build.sh` (or `make clean && make`) to generate `EBOOT.PBP`.
-- Copy `EBOOT.PBP` to your PSP game folder (for example `ms0:/PSP/GAME/PSPPLAYER/`).
+- Copy `EBOOT.PBP` to your PSP game folder (for example `ms0:/PSP/GAME/OPUSPSPPLAYER/`).
 - Launch the app on PSP/PSP Go, then browse to your music folder.
 - Controls:
   - `Up/Down`: move selection
